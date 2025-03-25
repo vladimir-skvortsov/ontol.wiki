@@ -24,7 +24,7 @@ Follow these steps to start using the Ontol DSL Parser:
    element: 'Element', ''
 
    hierarchy:
-   elem_set_rel: element aggregation set, { leftChar: '*' }
+   element aggregation set, { leftChar: '*' }
    ```
 
 5. **Parse Your First File**: Use the command below to parse an `.ontol` file and generate JSON and PlantUML outputs:
