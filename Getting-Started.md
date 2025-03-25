@@ -16,7 +16,7 @@ Follow these steps to start using the Ontol DSL Parser:
    ontol --version
    ```
 
-3. ***Write Your First File*: Use any editor to create your first `set_theory.ontol` file:
+3. **Write Your First File**: Use any editor to create your first `set_theory.ontol` file:
 
    ```plain_text
    types:
