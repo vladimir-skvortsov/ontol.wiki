@@ -1,4 +1,4 @@
-Welcome to the Ontol DSL Parser! This guide will help you quickly get up and running with parsing and visualizing ontology files using our tool.
+This guide will help you quickly get up and running with parsing and visualizing ontology files using our tool.
 
 ## Quick Start Guide
 
@@ -16,10 +16,21 @@ Follow these steps to start using the Ontol DSL Parser:
    ontol --version
    ```
 
-3. **Parse Your First File**: Use the command below to parse an `.ontol` file and generate JSON and PlantUML outputs:
+3. ***Write Your First File*: Use any editor to create your first `set_theory.ontol` file:
+
+   ```plain_text
+   types:
+   set: 'Set', ''
+   element: 'Element', ''
+
+   hierarchy:
+   elem_set_rel: element aggregation set, { leftChar: '*' }
+   ```
+
+5. **Parse Your First File**: Use the command below to parse an `.ontol` file and generate JSON and PlantUML outputs:
 
    ```bash
-   ontol path/to/yourfile.ontol
+   ontol set_theory.ontol
    ```
 
 ## Detailed Usage Instructions
@@ -57,8 +68,3 @@ The parser generates several output formats:
 -  **PNG Image**: A PNG image rendered from the PlantUML file.
 
 These outputs provide both human-readable and machine-readable formats for further processing or visualization.
-
----
-
-This page provides a straightforward guide to getting started with the Ontol DSL Parser, including installation, basic usage, and output information.
-
