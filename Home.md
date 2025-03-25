@@ -1,5 +1,3 @@
-# Ontol DSL Parser
-
 Welcome to the Ontol DSL Parser wiki! This project is a powerful command-line tool designed for parsing and visualizing ontology files written in the Ontol DSL. It is capable of generating JSON representations and PlantUML diagrams from `.ontol` files, making it easier to understand and work with complex ontologies.
 
 ## Key Features
